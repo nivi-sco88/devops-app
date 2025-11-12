@@ -1,0 +1,5 @@
+{
+  "name": "DevOps Duolingo",
+  "description": "A step-by-step, interactive learning platform to master DevOps concepts, inspired by the Duolingo experience. Learn everything from Git and Docker to CI/CD and Kubernetes in bite-sized, engaging lessons.",
+  "requestFramePermissions": []
+}

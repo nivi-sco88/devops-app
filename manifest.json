@@ -1,0 +1,16 @@
+{
+  "short_name": "DevOps Quest",
+  "name": "DevOps Quest",
+  "description": "Your journey to becoming a DevOps master begins now!",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#0f172a",
+  "background_color": "#0f172a"
+}
